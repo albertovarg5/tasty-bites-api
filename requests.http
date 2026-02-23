@@ -1,0 +1,25 @@
+### GET Menu Item By ID (SUCCESS)
+GET http://localhost:3001/api/menu/2
+
+###
+
+### PUT Update Menu Item (SUCCESS)
+PUT http://localhost:3001/api/menu/2
+Content-Type: application/json
+
+{
+  "name": "Cheeseburger Deluxe",
+  "description": "Juicy beef burger with cheese, lettuce, tomato and sauce.",
+  "price": 11.49,
+  "category": "entree",
+  "ingredients": ["beef", "cheese", "bun", "lettuce", "tomato"],
+  "available": true
+}
+
+###
+
+### DELETE Menu Item (SUCCESS)
+DELETE http://localhost:3001/api/menu/2
+
+### GET Menu Item By ID (404 example)
+GET http://localhost:3001/api/menu/2
